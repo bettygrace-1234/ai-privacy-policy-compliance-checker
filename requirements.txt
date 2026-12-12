@@ -1,0 +1,10 @@
+pymupdf
+spacy
+numpy
+pandas
+openpyxl
+scikit-learn
+lime
+shap
+ollama
+flask
